@@ -122,8 +122,8 @@ Data Http.post(String url, Data body,        Data headers, String method, int ti
 <T> T State.local (String key [, User.Type user] [, Object value [, long ttl]])
 <T> T State.global(String key [, User.Type user] [, Object value [, long ttl]])
 
-// User — from .process((data, user) -> ...)
-String login()   boolean active()   Set<String> roles()   Set<String> groups()
+// User — from .process((data, user) -> ...); name() is the login, displayName() the friendly label
+String name()   String displayName()   boolean active()   Set<String> roles()   Set<String> groups()
 boolean hasRole(String role)        boolean isMemberOf(String group)
 ```
 
